@@ -1,0 +1,19 @@
+{
+  "name": "tonalis-web",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.11.2",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @tonalis/app dev",
+    "dev:ext": "pnpm --filter @tonalis/extension dev",
+    "dev:ext:firefox": "pnpm --filter @tonalis/extension dev:firefox",
+    "build": "pnpm -r build",
+    "build:site": "pnpm --filter @tonalis/extension package && pnpm --filter @tonalis/app build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "fixtures": "node scripts/capture-fixtures.mjs"
+  }
+}
