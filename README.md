@@ -100,7 +100,7 @@ Grab the latest signed APK from the [Releases](https://github.com/officialtofeek
 
 We welcome contributions to Tonalis! Please review our [Contributing Guide](CONTRIBUTING.md) and [Code of Conduct](CODE_OF_CONDUCT.md) before submitting a Pull Request.
 
-[**Contributing Guide**](CONTRIBUTING.md) · [**Code of Conduct**](CODE_OF_CONDUCT.md) · [**Maintainers**](MAINTAINERS.md) · [**Additional Docs**](ADDITIONAL.md)
+[**Contributing Guide**](CONTRIBUTING.md) · [**Code of Conduct**](CODE_OF_CONDUCT.md) · [**Maintainers**](MAINTAINERS.md) · [**Brand Kit**](BRAND_KIT.md) · [**Additional Docs**](ADDITIONAL.md)
 
 </div>
 

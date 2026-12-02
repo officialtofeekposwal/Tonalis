@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#171722"/>
+      <stop offset="100%" stop-color="#0B0B10"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF3B5C"/>
+      <stop offset="55%" stop-color="#E0247A"/>
+      <stop offset="100%" stop-color="#7C4DFF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#FF3B5C" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0B0B10" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bgGrad)"/>
+  <rect width="512" height="512" rx="116" fill="url(#glow)"/>
+  <rect x="6" y="6" width="500" height="500" rx="110" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="4"/>
+  <!-- Harmonic Tonalis "T" + soundwave bars -->
+  <path d="M128 164 C172 132, 340 132, 384 164" fill="none" stroke="url(#accentGrad)" stroke-width="34" stroke-linecap="round"/>
+  <rect x="236" y="156" width="40" height="218" rx="20" fill="url(#accentGrad)"/>
+  <rect x="164" y="218" width="32" height="114" rx="16" fill="url(#accentGrad)" opacity="0.9"/>
+  <rect x="316" y="218" width="32" height="114" rx="16" fill="url(#accentGrad)" opacity="0.9"/>
+  <rect x="102" y="246" width="26" height="58" rx="13" fill="url(#accentGrad)" opacity="0.6"/>
+  <rect x="384" y="246" width="26" height="58" rx="13" fill="url(#accentGrad)" opacity="0.6"/>
+</svg>
