@@ -1,14 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
-    <mask id="sonicCutout">
+    <mask id="orbitCutout">
       <rect width="512" height="512" fill="white"/>
-      <!-- Focal point at (172, 340): core dot + 2 concentric rounded-cap sonic arcs -->
-      <circle cx="172" cy="340" r="24" fill="black"/>
-      <path d="M 172 252 A 88 88 0 0 1 260 340" fill="none" stroke="black" stroke-width="34" stroke-linecap="round"/>
-      <path d="M 172 184 A 156 156 0 0 1 328 340" fill="none" stroke="black" stroke-width="34" stroke-linecap="round"/>
-      <path d="M 172 116 A 224 224 0 0 1 396 340" fill="none" stroke="black" stroke-width="34" stroke-linecap="round"/>
+      <!-- Centered tone core -->
+      <circle cx="256" cy="256" r="32" fill="black"/>
+      <!-- Opposing symmetric concentric sonic-orbit arcs -->
+      <path d="M 183 207 A 88 88 0 0 1 329 207" fill="none" stroke="black" stroke-width="28" stroke-linecap="round"/>
+      <path d="M 329 305 A 88 88 0 0 1 183 305" fill="none" stroke="black" stroke-width="28" stroke-linecap="round"/>
+      <path d="M 138 175 A 144 144 0 0 1 374 175" fill="none" stroke="black" stroke-width="28" stroke-linecap="round"/>
+      <path d="M 374 337 A 144 144 0 0 1 138 337" fill="none" stroke="black" stroke-width="28" stroke-linecap="round"/>
     </mask>
   </defs>
   <rect width="512" height="512" rx="112" fill="#0B0B10"/>
-  <circle cx="256" cy="256" r="192" fill="#1ED760" mask="url(#sonicCutout)"/>
+  <circle cx="256" cy="256" r="192" fill="#FF3B5C" mask="url(#orbitCutout)"/>
 </svg>
