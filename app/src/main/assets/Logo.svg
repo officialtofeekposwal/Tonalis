@@ -1,11 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
-  <!-- Flat Obsidian Canvas -->
+  <defs>
+    <mask id="sonicCutout">
+      <rect width="512" height="512" fill="white"/>
+      <!-- Focal point at (172, 340): core dot + 2 concentric rounded-cap sonic arcs -->
+      <circle cx="172" cy="340" r="24" fill="black"/>
+      <path d="M 172 252 A 88 88 0 0 1 260 340" fill="none" stroke="black" stroke-width="34" stroke-linecap="round"/>
+      <path d="M 172 184 A 156 156 0 0 1 328 340" fill="none" stroke="black" stroke-width="34" stroke-linecap="round"/>
+      <path d="M 172 116 A 224 224 0 0 1 396 340" fill="none" stroke="black" stroke-width="34" stroke-linecap="round"/>
+    </mask>
+  </defs>
   <rect width="512" height="512" rx="112" fill="#0B0B10"/>
-  <!-- Concentric-Arc Geometric Tonalis "T" Mark (Pure Flat #1ED760 / #F7F7FA) -->
-  <!-- Top left-to-right sweeping wave arc -->
-  <path d="M 112 192 A 144 144 0 0 1 400 192 L 348 192 A 92 92 0 0 0 164 192 Z" fill="#F7F7FA"/>
-  <!-- Inner harmonic arc -->
-  <path d="M 176 232 A 80 80 0 0 1 336 232 L 288 232 A 32 32 0 0 0 224 232 Z" fill="#1ED760"/>
-  <!-- Vertical stem + lower resonance arc -->
-  <path d="M 228 232 L 284 232 L 284 312 A 96 96 0 0 1 188 408 L 188 356 A 44 44 0 0 0 228 312 Z" fill="#F7F7FA"/>
+  <circle cx="256" cy="256" r="192" fill="#1ED760" mask="url(#sonicCutout)"/>
 </svg>
