@@ -1,27 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
-  <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#171722"/>
-      <stop offset="100%" stop-color="#0B0B10"/>
-    </linearGradient>
-    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#FF3B5C"/>
-      <stop offset="55%" stop-color="#E0247A"/>
-      <stop offset="100%" stop-color="#7C4DFF"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="50%" cy="45%" r="55%">
-      <stop offset="0%" stop-color="#FF3B5C" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#0B0B10" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <rect width="512" height="512" rx="116" fill="url(#bgGrad)"/>
-  <rect width="512" height="512" rx="116" fill="url(#glow)"/>
-  <rect x="6" y="6" width="500" height="500" rx="110" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="4"/>
-  <!-- Harmonic Tonalis "T" + soundwave bars -->
-  <path d="M128 164 C172 132, 340 132, 384 164" fill="none" stroke="url(#accentGrad)" stroke-width="34" stroke-linecap="round"/>
-  <rect x="236" y="156" width="40" height="218" rx="20" fill="url(#accentGrad)"/>
-  <rect x="164" y="218" width="32" height="114" rx="16" fill="url(#accentGrad)" opacity="0.9"/>
-  <rect x="316" y="218" width="32" height="114" rx="16" fill="url(#accentGrad)" opacity="0.9"/>
-  <rect x="102" y="246" width="26" height="58" rx="13" fill="url(#accentGrad)" opacity="0.6"/>
-  <rect x="384" y="246" width="26" height="58" rx="13" fill="url(#accentGrad)" opacity="0.6"/>
+  <!-- Flat Obsidian Canvas -->
+  <rect width="512" height="512" rx="112" fill="#0B0B10"/>
+  <!-- Concentric-Arc Geometric Tonalis "T" Mark (Pure Flat #1ED760 / #F7F7FA) -->
+  <!-- Top left-to-right sweeping wave arc -->
+  <path d="M 112 192 A 144 144 0 0 1 400 192 L 348 192 A 92 92 0 0 0 164 192 Z" fill="#F7F7FA"/>
+  <!-- Inner harmonic arc -->
+  <path d="M 176 232 A 80 80 0 0 1 336 232 L 288 232 A 32 32 0 0 0 224 232 Z" fill="#1ED760"/>
+  <!-- Vertical stem + lower resonance arc -->
+  <path d="M 228 232 L 284 232 L 284 312 A 96 96 0 0 1 188 408 L 188 356 A 44 44 0 0 0 228 312 Z" fill="#F7F7FA"/>
 </svg>
