@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="640" height="160">
+  <defs>
+    <mask id="orbitCutout">
+      <rect width="512" height="512" fill="white"/>
+      <path d="M 190.18 218 A 76 76 0 0 1 321.82 218" fill="none" stroke="black" stroke-width="26" stroke-linecap="round"/>
+      <path d="M 321.82 294 A 76 76 0 0 1 190.18 294" fill="none" stroke="black" stroke-width="26" stroke-linecap="round"/>
+      <path d="M 141.69 190 A 132 132 0 0 1 370.31 190" fill="none" stroke="black" stroke-width="26" stroke-linecap="round"/>
+      <path d="M 370.31 322 A 132 132 0 0 1 141.69 322" fill="none" stroke="black" stroke-width="26" stroke-linecap="round"/>
+    </mask>
+  </defs>
+  <rect width="640" height="160" fill="#0B0B10"/>
+  <g transform="translate(24, 16) scale(0.25)">
+    <circle cx="256" cy="256" r="216" fill="#FF3B5C" mask="url(#orbitCutout)"/>
+  </g>
+  <text x="176" y="106" font-family="'Plus Jakarta Sans', 'Space Grotesk', sans-serif" font-size="78" font-weight="700" letter-spacing="-2.5" fill="#F7F7FA">Tonalis</text>
+</svg>
